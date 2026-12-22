@@ -1,3 +1,6 @@
+these information will be added to the database 
+
+
 true or false:
 q1
 Suppose a laboratory needs to store information about the available vaccines, patient data, and their vaccination sessions.
