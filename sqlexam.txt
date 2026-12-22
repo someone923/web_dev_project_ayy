@@ -1,0 +1,74 @@
+true or false:
+q1
+Suppose a laboratory needs to store information about the available vaccines, patient data, and their vaccination sessions.
+So we created these tables:
+
+patient(idp, fname, lname, birth_date)
+vaccin(idv, name, required_doses)
+vaccination(idp, idv, nth_dose, date)
+where nth_dose is the dose number (1,2,3...until n=required_doses)
+With the primary keys:
+(idp),(idv),(idp, idv, nth_dose)
+
+Is this schema normalized and in 3NF?
+(note: we will use these tables in the next questions)
+
+q2
+
+According to the relational schema, is the following query correct to create the "vaccination" table?
+
+CREATE TABLE vaccination (
+    idp INT,
+    idv INT,
+    nth_dose INT,
+    date DATE,
+    PRIMARY KEY (idp, idv, nth_dose)
+);
+
+q3
+
+is the query correct for finding the patients who have not received all the required doses?
+SELECT V1.idv FROM vaccination V1 JOIN vaccin v2 ON V1.idv=V2.idv WHERE V1.nth_dose<V2.required_doses;
+
+qcm
+
+how to remove a column from a table? :
+-using UPDATE
+-using ALTER
+-using DELETE
+
+q2
+
+SELECT p.idp,p.fname, p.lname
+FROM patient p
+WHERE NOT EXISTS (
+    SELECT *
+    FROM vaccin v
+    WHERE NOT EXISTS (
+        SELECT *
+        FROM vaccination vac
+        WHERE vac.idp = p.idp
+          AND vac.idv = v.idv
+    )
+);
+this query returns:
+-The patients who haven't taken any vaccines yet.
+-The patients who took all the available vaccines.
+-The patients who took at least one vaccin
+
+q3
+
+what are the correct querys to select the patients who took a vaccin in May 2024:
+a- SELECT idp, fname, lname
+FROM patient
+WHERE idp IN (
+    SELECT idp
+    FROM vaccination
+    WHERE date BETWEEN '2024-05-1' AND '2024-05-31'
+);
+b-SELECT idp,fname,lname FROM patient WHERE EXISTS(SELECT * FROM vaccination WHERE date<'2024-06-1' AND date>'2024-04-30');
+c-SELECT DISTINCT P.idp,P.fname,P.lname FROM patient P JOIN vaccination V ON P.idp=V.idp WHERE V.date<'2024-06-1' AND V.date>'2024-04-30';
+
+-a and c
+- c and b
+- the 3 are correct
