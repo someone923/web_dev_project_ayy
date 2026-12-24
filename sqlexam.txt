@@ -31,7 +31,7 @@ CREATE TABLE vaccination (
 q3
 
 is the query correct for finding the patients who have not received all the required doses?
-SELECT V1.idv FROM vaccination V1 JOIN vaccin v2 ON V1.idv=V2.idv WHERE V1.nth_dose<V2.required_doses;
+SELECT V1.idp FROM vaccination V1 JOIN vaccin v2 ON V1.idv=V2.idv WHERE V1.nth_dose<V2.required_doses;
 
 qcm
 
