@@ -2,7 +2,7 @@ these information will be added to the database
 
 
 true or false:
-q1
+q1 (3pts)
 Suppose a laboratory needs to store information about the available vaccines, patient data, and their vaccination sessions.
 So we created these tables:
 
@@ -16,7 +16,7 @@ With the primary keys:
 Is this schema normalized and in 3NF?
 (note: we will use these tables in the next questions)
 
-q2
+q2 (3pts)
 
 According to the relational schema, is the following query correct to create the "vaccination" table?
 
@@ -28,19 +28,19 @@ CREATE TABLE vaccination (
     PRIMARY KEY (idp, idv, nth_dose)
 );
 
-q3
+q3 (3pts)
 
 is the query correct for finding the patients who have not received all the required doses?
 SELECT V1.idp FROM vaccination V1 JOIN vaccin v2 ON V1.idv=V2.idv WHERE V1.nth_dose<V2.required_doses;
 
 qcm
-
+q1 (3.5pts)
 how to remove a column from a table? :
 -using UPDATE
 -using ALTER
 -using DELETE
 
-q2
+q2 (4pts)
 
 SELECT p.idp,p.fname, p.lname
 FROM patient p
@@ -59,7 +59,7 @@ this query returns:
 -The patients who took all the available vaccines.
 -The patients who took at least one vaccin
 
-q3
+q3 (3.5pts)
 
 what are the correct querys to select the patients who took a vaccin in May 2024:
 a- SELECT idp, fname, lname
