@@ -1,0 +1,52 @@
+CREATE TABLE utilisateur(
+id_utilisateur INT PRIMARY KEY,
+nom VARCHAR(20),
+prenom VARCHAR(20),
+email VARCHAR(30),
+mot_de_passe VARCHAR(20),
+role VARCHAR(2));
+
+CREATE TABLE module(
+id_module PRIMARY KEY,
+nom_module VARCHAR(30),
+description VARCHAR(600));
+
+CREATE TABLE examen(
+id_examen INT PRIMARY KEY,
+titre VARCHAR(30),
+description VARCHAR(600),
+id_module INT,
+FOREIGN key (id_module) REFERENCES module(id_module));
+
+CREATE TABLE question(
+id_question INT PRIMARY KEY,
+enonce VARCHAR(600),
+type_question VARCHAR(5),
+bareme DECIMAL(4,2),
+id_examen INT,
+FOREIGN KEY (id_examen) REFERENCES examen(id_examen));
+
+CREATE TABLE reponse(
+id_reponse INT PRIMARY KEY,libelle VARCHAR(300),
+est_correcte VARCHAR(2),
+id_question INT,
+FOREIGN KEY (id_question) REFERENCES question(id_question));
+
+CREATE TABLE reponse_etudiant(
+id_rep_etudiant INT PRIMARY KEY,
+id_etudiant INT,
+id_question INT,
+id_reponse INT,
+FOREIGN KEY (id_etudiant) REFERENCES utilisateur(id_utilisateur),
+FOREIGN KEY (id_question) REFERENCES question(id_question),
+FOREIGN KEY (id_reponse) REFERENCES reponse(id_reponse));
+
+CREATE TABLE resultat(
+id_resultat PRIMARY KEY,
+id_etudiant INT,
+id_examen INT,
+nombre_correctes INT,
+note_obtenue DECIMAL(4,2),
+date_soumission DATE,
+FOREIGN KEY (id_etudiant) REFERENCES utilisateur(id_utilisateur),
+FOREIGN KEY (id_examen) REFERENCES examen(id_examen));
