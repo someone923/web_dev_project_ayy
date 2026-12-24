@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="icon" href="resources/icon.png">
+    <link rel="stylesheet" href="css/main.css">
+    <title>Quizzy | Sign Up</title>
+  </head>
+<body>
+
+  <div id="main">
+
+    <div id="graphic">
+      <img src="resources/logo.png" height="110" width="100" alt="logo">
+    </div>
+
+    <div class="panel">
+
+      <form action="../signup.php" method="post">
+
+        <div class="slot">
+          <label for="firstn">First Name:</label> <br>
+          <input type="text" id="firstn" placeholder="Enter your first name" name="first" maxlength="25">
+        </div>
+
+        <div class="slot">
+          <label for="lastn">Last Name:</label> <br>
+          <input type="text" id="lastn" placeholder="Enter your last name" name="last" maxlength="25">
+        </div>
+
+        <div class="slot">
+          <label for="email" title="e.x. example@mail.com">E-Mail:</label> <br>
+          <input type="text" id="email" placeholder="Enter your e-mail" name="email" maxlength="50" required>
+        </div>
+
+        <div class="slot">
+          <label for="pass" title="i.e. a string whose minimum characters length is 8, and has a one symbol at least(_ @ / - *)">Password:</label> <br>
+          <input type="text" id="pass" placeholder="Enter your password" name="password" maxlength="50" required>
+        </div>
+
+        <div class="slot" id="submit">
+          <input type="submit" value="Sign Up">
+        </div>
+
+      </form>
+
+      <p class="remark">You already have an account? <span id="transfer"><a href="login.html">Log In!</a></span></p>
+
+    </div>
+  </div>
+
+</body>
+</html>

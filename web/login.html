@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="icon" href="resources/icon.png">
+    <link rel="stylesheet" href="css/main.css">
+    <title>Quizzy | Log In</title>
+  </head>
+<body>
+
+  <div id="main">
+
+    <div id="graphic">
+      <img src="resources/logo.png" height="110" width="100" alt="logo">
+    </div>
+
+    <div class="panel">
+
+    <form action="../login.php" method="post">
+
+      <div class="slot">
+        <label for="email">E-Mail:</label> <br>
+        <input type="text" id="email" placeholder="Enter your Email" name="email" maxlength="50" required>
+      </div>
+
+      <div class="slot">
+        <label for="pass">Password:</label> <br>
+        <input type="text" id="pass" placeholder="Enter your password" name="password" maxlength="50" required>
+      </div>
+
+      <div class="slot">
+        <label for="remember"><p class="remark">Remember me?</p></label>
+        <input type="checkbox" id="remember" name="remember" checked>
+      </div>
+
+      <div class="slot" id="submit">
+        <input type="submit" value="Log In">
+      </div>
+
+    </form>
+
+    <p class="remark">You have not an account? <span id="transfer"><a href="signup.html">Sign Up!</a></span></p>
+
+    </div>
+  </div>
+
+</body>
+</html>
