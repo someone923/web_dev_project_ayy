@@ -1,5 +1,7 @@
+we will name it "thedatabase" plz
+
 CREATE TABLE utilisateur(
-id_utilisateur INT PRIMARY KEY,
+id_utilisateur INT AUTO_INCREMENT PRIMARY KEY,
 nom VARCHAR(20),
 prenom VARCHAR(20),
 email VARCHAR(30),
@@ -27,13 +29,14 @@ id_examen INT,
 FOREIGN KEY (id_examen) REFERENCES examen(id_examen));
 
 CREATE TABLE reponse(
-id_reponse INT PRIMARY KEY,libelle VARCHAR(300),
+id_reponse INT AUTO_INCREMENT PRIMARY KEY,
+libelle VARCHAR(300),
 est_correcte VARCHAR(2),
 id_question INT,
 FOREIGN KEY (id_question) REFERENCES question(id_question));
 
 CREATE TABLE reponse_etudiant(
-id_rep_etudiant INT PRIMARY KEY,
+id_rep_etudiant INT AUTO_INCREMENT PRIMARY KEY,
 id_etudiant INT,
 id_question INT,
 id_reponse INT,
@@ -42,7 +45,7 @@ FOREIGN KEY (id_question) REFERENCES question(id_question),
 FOREIGN KEY (id_reponse) REFERENCES reponse(id_reponse));
 
 CREATE TABLE resultat(
-id_resultat PRIMARY KEY,
+id_resultat INT AUTO_INCREMENT PRIMARY KEY,
 id_etudiant INT,
 id_examen INT,
 nombre_correctes INT,
