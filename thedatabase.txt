@@ -29,7 +29,7 @@ id_examen INT,
 FOREIGN KEY (id_examen) REFERENCES examen(id_examen));
 
 CREATE TABLE reponse(
-id_reponse INT AUTO_INCREMENT PRIMARY KEY,
+id_reponse INT PRIMARY KEY,
 libelle VARCHAR(300),
 est_correcte VARCHAR(2),
 id_question INT,
