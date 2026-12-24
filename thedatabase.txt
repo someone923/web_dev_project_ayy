@@ -1,5 +1,5 @@
 we will name it "thedatabase" plz
-
+note: role will be "A" or "E"
 CREATE TABLE utilisateur(
 id_utilisateur INT AUTO_INCREMENT PRIMARY KEY,
 nom VARCHAR(20),
@@ -9,7 +9,7 @@ mot_de_passe VARCHAR(20),
 role VARCHAR(2));
 
 CREATE TABLE module(
-id_module PRIMARY KEY,
+id_module INT PRIMARY KEY,
 nom_module VARCHAR(30),
 description VARCHAR(600));
 
@@ -28,6 +28,7 @@ bareme DECIMAL(4,2),
 id_examen INT,
 FOREIGN KEY (id_examen) REFERENCES examen(id_examen));
 
+note: est_correcte will be "T" or "F"
 CREATE TABLE reponse(
 id_reponse INT PRIMARY KEY,
 libelle VARCHAR(300),
