@@ -1,38 +1,33 @@
 true or false
 
-q1(2.5pts)
+q1(2pts)
 
 Cookies are user data stored on the server.
 .
 .
 
-q2(2.5pts)
+q2(3pts)
  
 in html, "placeholder" specifies the URL or page where the form data will be sent when the form is submitted.
 .
 .
 
-q3(2.5pts)
-
-soon
-q4(2.5pts)
-soon
 qcm
 
-q1(2.5pts)
+q1(3pts)
 
 div > p .what does this target in css?: 
  -all <p> elements inside a <div> element, including nested descendants.
  -all <p> elements that are direct children of a <div>.
  -a <p> element that immediately follows a <div> and shares the same parent. 
 
-q2(2.5pts)
+q2(3pts)
 what is the padding in css?:
  -the space between the element's border and the surrounding elements.
  -the space between the border and the content
  -none of the above
 
-q3 (2.5pts)
+q3 (3pts)
 
 tr:nth-child(odd){
 background-color:red;}
@@ -41,9 +36,11 @@ this code:
  -changes the background color of all lines with odd indices to red
  -syntax error
 
-q4(2.5pts)
+q4(3pts)
 
 What is the difference between GET and POST methods in HTTP?
    -GET sends data in the request body, while POST sends data through the URL.
    -GET sends data through the URL, while POST typically sends data in the request body.
   -GET is used to send data to the server, while POST is used to receive data from the server.
+
+q4(3pts)
