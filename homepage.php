@@ -9,9 +9,9 @@ $conn=mysqli_connect("localhost","root","","thedatabase");?>
     if(isset($_SESSION["id_utilisateur"])){
    echo "<a href='logout.php'>log out</a>";
    }else{
-   echo "<a href='login.html'>LOG IN</a>";
+   echo "<a href='web/login.html'>LOG IN</a>";
      echo "<br>";
-   echo "<a href='signup.html'>SIGN UP</a>";
+   echo "<a href='web/signup.html'>SIGN UP</a>";
    }
     if(isset($_SESSION["id_utilisateur"])){
   
