@@ -26,8 +26,12 @@ $conn=mysqli_connect("localhost","root","","thedatabase");?>
 <h3>description here</h3>
 <?php
 //students and admins can view the exams
-echo "<a href='examspage.php'>View Exams</a>";
+if(isset($_SESSION["id_utilisateur"])){
+  
+    echo "<a href='examspage.php'>View Exams</a>";
 echo "<br>";
+
+    }
 //an admin can see the students list
 if(isset($_SESSION["role"]) && $_SESSION["role"]=="A"){
 echo "<a href='studentslist.php'>Students List</a>";
