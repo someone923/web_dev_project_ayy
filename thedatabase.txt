@@ -20,6 +20,7 @@ description VARCHAR(600),
 id_module INT,
 FOREIGN key (id_module) REFERENCES module(id_module));
 
+note: type_question will be "TF" or "QCM"
 CREATE TABLE question(
 id_question INT PRIMARY KEY,
 enonce VARCHAR(600),
