@@ -49,11 +49,14 @@ When the mouse moves over an "<h2>" element, its text color changes to blue inst
 After a 200ms delay, it gradually increases in size by 10% over 1 second, starting fast and becoming slower.
 When the mouse moves away, it gradually returns to its original size.
 what is the correct css code for this?:
-a-
+
+a-h1{ transition: transform 1s 200ms ease-out;}
+h1:focus{transform: scale(1.1); color:blue;}
 
 b-h1{ transition: transform 1s 200ms ease-out;}
 h1:hover{transform: scale(1.1); color:blue;}     
 
-c-
+c-h1{ transition: transform 200ms 1s ease-in;}
+h1:hover{transform: scale(1.1); color:blue;}
 
 (the correct answer is b)
