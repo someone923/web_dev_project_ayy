@@ -13,11 +13,13 @@ id_module INT PRIMARY KEY,
 nom_module VARCHAR(30),
 description VARCHAR(600));
 
+note: duree is given in minutes 
 CREATE TABLE examen(
 id_examen INT PRIMARY KEY,
 titre VARCHAR(30),
 description VARCHAR(600),
 id_module INT,
+duree INT,
 FOREIGN key (id_module) REFERENCES module(id_module));
 
 note: type_question will be "TF" or "QCM"
