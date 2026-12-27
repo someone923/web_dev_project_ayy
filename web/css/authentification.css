@@ -153,6 +153,9 @@ input[name] {
   min-width: 240px;
   max-width: fit-content;
 }
+input[required] {
+  border-color: #000;
+}
 input:not([required])::placeholder {
   color: black;
   opacity: 0.5;
