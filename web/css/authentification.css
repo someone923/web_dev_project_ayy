@@ -156,6 +156,10 @@ input[name] {
 input[required] {
   border-color: #000;
 }
+input:required:user-invalid {
+  border-color: #f22;
+  background-color: rgba(80, 16, 16, 0.3);
+}
 input:not([required])::placeholder {
   color: black;
   opacity: 0.5;
