@@ -1,6 +1,7 @@
 * {
   box-sizing: border-box;
   user-select: none;
+  overflow: hidden;
 }
 html body {
   margin: 0;
@@ -11,33 +12,90 @@ html body {
   width: 100vw;
 }
 
+
 @font-face {
   font-family: "Mont";
-  src: url("../fonts/Montserrat-Regular.ttf");
+  src: url("../resources/fonts/Montserrat-Regular.ttf");
 }
 @font-face {
   font-family: "Jet";
-  src: url("../fonts/JetBrainsMono-Regular.ttf");
+  src: url("../resources/fonts/JetBrainsMono-Regular.ttf");
 }
+
+@keyframes showUp {
+  from {
+    opacity: 0.3;
+    transform: scale(1.2);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes slideDown {
+  from {
+    transform: translateY(-200px);
+    opacity: 0.8;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes isHighlighted {
+  from {
+    color: #111;
+    text-decoration: none;
+  }
+  to {
+    color: #87cefa;
+    text-decoration: underline;
+  }
+}
+@keyframes colorAlter {
+  from {
+    background-position: 100% 50%;
+  }
+  to {
+    background-position: 0% 0%;
+  }
+}
+@keyframes requirementEmphasis {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.4;
+  }
+}
+
 
 #main {
   height: 100%;
   width: 100%;
 
-  background-image: url("../resources/background.jpg");
+  background-image: url("../resources/img/background.jpg");
   background-repeat: no-repeat;
   background-size: cover;
+  background-position: center;
+
+  transform-origin: center;
+
+  animation-name: showUp;
+  animation-duration: 1600ms;
+  animation-timing-function: ease-in-out;
 }
 #graphic {
-  min-width: 67;
-  max-width: 10%;
-  margin: auto;
+  margin: 0 auto;
 
   display: flex;
   flex-direction: column;
+
+  animation: slideDown 1s ease;
 }
 .panel {
   background: linear-gradient(160deg, #A6A6A6, #FDFAF1, #EAECEB);
+  background-position: 0% 0%;
 
   border-color: #ddd6cc;
   border-width: 2px;
@@ -46,10 +104,13 @@ html body {
 
   display: flex;
   flex-direction: column;
+  box-sizing: border-box;
 
   height: 70%;
   width: 30%;
   margin: auto;
+
+  animation: slideDown 1s ease, colorAlter 10s linear;
 }
 .slot {
   max-width: fit-content;
@@ -71,6 +132,9 @@ label {
 label:hover {
   color: #87cefa;
   text-decoration: underline;
+
+  animation-name: isHighlighted;
+  animation-duration: 120ms;
 }
 label[title]:hover {
   cursor: copy;
@@ -86,7 +150,8 @@ input[name] {
   background-color: #f9f9f9;
 
   height: 40px;
-  width: 240px;
+  min-width: 240px;
+  max-width: fit-content;
 }
 input:not([required])::placeholder {
   color: black;
@@ -94,12 +159,12 @@ input:not([required])::placeholder {
 }
 input[required]:not(:focus)::placeholder {
   color: #0f0f0f;
-  opacity: 1;
+  animation: requirementEmphasis 400ms ease-in-out infinite alternate;
 }
 input[type="submit"] {
   cursor: pointer;
-  background: linear-gradient(120deg, #0B3B8C, #17A2D6, #7EC8E3, #F9A83B);
   position: relative;
+  background: linear-gradient(120deg, #0B3B8C, #17A2D6, #7EC8E3, #F9A83B);
 
   color: #fff;
   font-family: sans-serif;
@@ -113,20 +178,27 @@ input[type="submit"] {
 
   margin-top: 0%;
   margin-bottom: 0px;
+
+  background-size: 200% 100%;
+  background-position: 0% 0%;
+
+  animation: colorAlter 3s linear;
 }
 .remark {
   font-family: "Mont";
   font-weight: 100;
   font-size: 0.8rem;
   text-align: center;
+  text-emphasis-color:
 
   margin-top: auto;
 }
 #transfer {
   color: blue;
-  cursor: pointer;
+  text-decoration: none;
 }
-#transfer:visited {
-  color: green;
+#transfer:hover {
+  color: #3333ee;
+  text-decoration: underline;*
   cursor: pointer;
 }

@@ -1,21 +1,19 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <link rel="icon" href="resources/icon.png">
-    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" href="resources/img/icon.png">
+    <link rel="stylesheet" href="css/authentification.css">
     <title>Quizzy | Log In</title>
   </head>
 <body>
 
   <div id="main">
 
-    <div id="graphic">
-      <img src="resources/logo.png" height="110" width="100" alt="logo">
-    </div>
+    <img id="graphic" src="resources/img/logo.png" height="110" width="160" alt="logo">
 
     <div class="panel">
 
-    <form action="../login.php" method="post">
+    <form action="login.php" method="post">
 
       <div class="slot">
         <label for="email">E-Mail:</label> <br>
@@ -38,7 +36,7 @@
 
     </form>
 
-    <p class="remark">You have not an account? <span id="transfer"><a href="signup.html">Sign Up!</a></span></p>
+    <p class="remark">You have not an account? <a id="transfer" href="signup.html">Sign Up!</a></p>
 
     </div>
   </div>
