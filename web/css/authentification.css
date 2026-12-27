@@ -98,11 +98,13 @@ html body {
 
   display: flex;
   flex-direction: column;
-
-  animation: slideDown 1s ease;
 }
-#graphic:hover {
+div:has(> #graphic:hover) {
+  margin: 0;
   animation: logoAnim 1s ease-in-out infinite alternate;
+}
+#graphic {
+  animation: slideDown 1s ease;
 }
 .panel {
   background: linear-gradient(160deg, #A6A6A6, #FDFAF1, #EAECEB);
