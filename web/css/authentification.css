@@ -104,7 +104,6 @@ html body {
 
   display: flex;
   flex-direction: column;
-  box-sizing: border-box;
 
   height: 70%;
   width: 30%;
@@ -196,7 +195,6 @@ input[type="submit"] {
   font-weight: 100;
   font-size: 0.8rem;
   text-align: center;
-  text-emphasis-color:
 
   margin-top: auto;
 }
