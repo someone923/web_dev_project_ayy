@@ -60,6 +60,14 @@ html body {
     background-position: 0% 0%;
   }
 }
+@keyframes logoAnim {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(1.1);
+  }
+}
 @keyframes requirementEmphasis {
   from {
     opacity: 1;
@@ -92,6 +100,9 @@ html body {
   flex-direction: column;
 
   animation: slideDown 1s ease;
+}
+#graphic:hover {
+  animation: logoAnim 1s ease-in-out infinite alternate;
 }
 .panel {
   background: linear-gradient(160deg, #A6A6A6, #FDFAF1, #EAECEB);
@@ -188,7 +199,7 @@ input[type="submit"] {
   background-size: 200% 100%;
   background-position: 0% 0%;
 
-  animation: colorAlter 3s linear;
+  animation: colorAlter 3s ease-in-out infinite alternate;
 }
 .remark {
   font-family: "Mont";
