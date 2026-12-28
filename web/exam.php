@@ -16,7 +16,7 @@ $_SESSION["id_examen"]=$_GET["exam_id"];
      if($row0!=null){
       echo "<h1>you have already submitted this exam</h1>";
       echo "<br>";
-      echo "<a href='studentresults?exam_id=$exam_id'>See you result</a>";
+      echo "<a href='studentresults.php?spicified_exam=$exam_id&id_etudiant={$_SESSION['id_utilisateur']}'>See you result</a>";
      }else{
      $res1=mysqli_query($conn,"SELECT * FROM examen WHERE id_examen=$exam_id");
      $e_row=mysqli_fetch_assoc($res1);
