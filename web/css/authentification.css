@@ -122,7 +122,7 @@ div:has(> #graphic:hover) {
   width: 30%;
   margin: auto;
 
-  animation: slideDown 1s ease, colorAlter 10s linear;
+  animation: slideDown 1s ease, colorAlter 5s linear infinite alternate;
 }
 .slot {
   max-width: fit-content;

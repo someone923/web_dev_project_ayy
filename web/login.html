@@ -1,48 +1,51 @@
 <!DOCTYPE html>
 <html>
   <head>
+
+    <title>Quizzy | Log In</title>
+
     <link rel="icon" href="resources/img/icon.png">
     <link rel="stylesheet" href="css/authentification.css">
-    <title>Quizzy | Log In</title>
+
   </head>
-<body>
+  <body>
 
-  <div id="main">
+    <div id="main">
 
-    <div>
-      <img id="graphic" src="resources/img/logo.png" height="110" width="160" alt="logo">
+      <div>
+        <img id="graphic" src="resources/img/logo.png" height="110" width="160" draggable="false" alt="logo">
+      </div>
+
+      <div class="panel">
+
+        <form action="login.php" method="post">
+
+          <div class="slot">
+            <label for="email">E-Mail:</label> <br>
+            <input type="text" id="email" placeholder="Enter your Email" name="email" maxlength="50" required>
+          </div>
+
+          <div class="slot">
+            <label for="pass">Password:</label> <br>
+            <input type="password" id="pass" placeholder="Enter your password" name="mot_de_passe" maxlength="50" required>
+          </div>
+
+          <div class="slot">
+            <label for="remember"><p class="remark">Remember me?</p></label>
+            <input type="checkbox" id="remember" name="remember" checked>
+          </div>
+
+          <div class="slot" id="submit">
+            <input type="submit" value="Log In">
+          </div>
+
+        </form>
+
+        <p class="remark">You have not an account? <a id="transfer" href="signup.html">Sign Up!</a></p>
+
+      </div>
+
     </div>
 
-    <div class="panel">
-
-      <form action="login.php" method="post">
-
-        <div class="slot">
-          <label for="email">E-Mail:</label> <br>
-          <input type="text" id="email" placeholder="Enter your Email" name="email" maxlength="50" required>
-        </div>
-
-        <div class="slot">
-          <label for="pass">Password:</label> <br>
-          <input type="text" id="pass" placeholder="Enter your password" name="mot_de_passe" maxlength="50" required>
-        </div>
-
-        <div class="slot">
-          <label for="remember"><p class="remark">Remember me?</p></label>
-          <input type="checkbox" id="remember" name="remember" checked>
-        </div>
-
-        <div class="slot" id="submit">
-          <input type="submit" value="Log In">
-        </div>
-
-      </form>
-
-      <p class="remark">You have not an account? <a id="transfer" href="signup.html">Sign Up!</a></p>
-
-    </div>
-
-  </div>
-
-</body>
+  </body>
 </html>

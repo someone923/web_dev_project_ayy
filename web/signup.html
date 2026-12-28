@@ -1,52 +1,55 @@
 <!DOCTYPE html>
 <html>
   <head>
+
+    <title>Quizzy | Sign Up</title>
+
     <link rel="icon" href="resources/img/icon.png">
     <link rel="stylesheet" href="css/authentification.css">
-    <title>Quizzy | Sign Up</title>
+
   </head>
-<body>
+  <body>
 
-  <div id="main">
+    <div id="main">
 
-    <div>
-      <img id="graphic" src="resources/img/logo.png" height="100" width="140" alt="logo">
+      <div>
+        <img id="graphic" src="resources/img/logo.png" height="100" width="140" draggable="false" alt="logo">
+      </div>
+
+      <div class="panel">
+
+        <form action="signup.php" method="post">
+
+          <div class="slot">
+            <label for="firstn">First Name:</label> <br>
+            <input type="text" id="firstn" placeholder="Enter your first name" name="nom" maxlength="25">
+          </div>
+
+          <div class="slot">
+            <label for="lastn">Last Name:</label> <br>
+            <input type="text" id="lastn" placeholder="Enter your last name" name="prenom" maxlength="25">
+          </div>
+
+          <div class="slot">
+            <label for="email" title="e.x. example@mail.com">E-Mail:</label> <br>
+            <input type="text" id="email" placeholder="Enter your e-mail" name="email" maxlength="50" required>
+          </div>
+
+          <div class="slot">
+            <label for="pass" title="i.e. a string whose minimum characters length is 8, and has a one symbol at least(_ @ / - *)">Password:</label> <br>
+            <input type="password" id="pass" placeholder="Enter your password" name="mot_de_passe" maxlength="50" required>
+          </div>
+
+          <div class="slot" id="submit">
+            <input type="submit" value="Sign Up">
+          </div>
+
+        </form>
+
+        <p class="remark">You already have an account? <a id="transfer" href="login.html">Log In!</a></p>
+
+      </div>
     </div>
 
-    <div class="panel">
-
-      <form action="signup.php" method="post">
-
-        <div class="slot">
-          <label for="firstn">First Name:</label> <br>
-          <input type="text" id="firstn" placeholder="Enter your first name" name="nom" maxlength="25">
-        </div>
-
-        <div class="slot">
-          <label for="lastn">Last Name:</label> <br>
-          <input type="text" id="lastn" placeholder="Enter your last name" name="prenom" maxlength="25">
-        </div>
-
-        <div class="slot">
-          <label for="email" title="e.x. example@mail.com">E-Mail:</label> <br>
-          <input type="text" id="email" placeholder="Enter your e-mail" name="email" maxlength="50" required>
-        </div>
-
-        <div class="slot">
-          <label for="pass" title="i.e. a string whose minimum characters length is 8, and has a one symbol at least(_ @ / - *)">Password:</label> <br>
-          <input type="text" id="pass" placeholder="Enter your password" name="mot_de_passe" maxlength="50" required>
-        </div>
-
-        <div class="slot" id="submit">
-          <input type="submit" value="Sign Up">
-        </div>
-
-      </form>
-
-      <p class="remark">You already have an account? <a id="transfer" href="login.html">Log In!</a></p>
-
-    </div>
-  </div>
-
-</body>
+  </body>
 </html>
