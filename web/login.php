@@ -2,7 +2,7 @@
 session_start();
 
 $conn=mysqli_connect("localhost","root","","thedatabase");
-$res=mysqli_query($conn,"SELECT * FROM utilisateur WHERE email='{$_POST["email"]}' AND mot_de_passe='{$_POST["mot_de_passe"]}'");
+$res=mysqli_query($conn,"SELECT * FROM utilisateur WHERE email='{$_POST['email']}' AND mot_de_passe='{$_POST['mot_de_passe']}'");
 $row=mysqli_fetch_assoc($res);
 
 if($row==null){
