@@ -7,6 +7,7 @@ $row=mysqli_fetch_assoc($res);
 
 if($row==null){
 echo "an error occured,try again or sign up if you don't have an account";
+header ("Location: login.html?error=invalid");
 }else{
 
 $_SESSION["id_utilisateur"]=$row["id_utilisateur"];
